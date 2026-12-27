@@ -45,12 +45,14 @@ Helyi hálózaton a szerverek maguktól megjelennek a listán.
 - Térképadat: © [OpenStreetMap](https://www.openstreetmap.org/copyright) közreműködők (ODbL)
 - A játékhoz ebből készített adatfájlok: [terkepadatok](terkepadatok) mappa, szintén ODbL licenccel, szabadon felhasználhatók
 - Kiegészítő épület-alaprajzok: Overture Maps Foundation, Microsoft ML Buildings (ODbL)
-- Az épületek, szobrok és szökőkutak megrajzolásához mintául szolgáló fényképek: a [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Gy%C3%B6ngy%C3%B6s) fotósai (CC BY-SA és közkincs)
+- Az épületek megrajzolásához mintául szolgáló fényképek: a [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Gy%C3%B6ngy%C3%B6s) fotósai (CC BY-SA és közkincs)
 - Domborzat: Copernicus DEM GLO-30 © DLR e.V. 2010–2014 és © Airbus Defence and Space GmbH 2014–2018, a Copernicus program keretében az Európai Unió és az ESA biztosítja; minden jog fenntartva
 - Unreal Engine, valamint a City Sample, a Lyra és a Niagara Examples elemei: Epic Games
 - Fák: European Hornbeam, Quixel Megascans (Epic Games)
 - Magyar beszédhangok: MOSS-TTS modellel készült gépi hangok
 
 A GYTA az Unreal® Engine-t használja. Az Unreal® az Epic Games, Inc. védjegye vagy bejegyzett védjegye az Amerikai Egyesült Államokban és máshol. Unreal® Engine, Copyright 1998–2026, Epic Games, Inc. Minden jog fenntartva.
+
+A játékban szereplő üzletek, bankok, benzinkutak és cégek neve kitalált, az intézmények felirata általános; a köztéri szobrok és szökőkutak saját tervek. A szereplők és a történet a képzelet műve, valódi személyhez vagy céghez nincs közük.
 
 A GYTA önálló, nem kereskedelmi játék, más játékok kiadóihoz nincs köze.
