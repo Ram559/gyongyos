@@ -23,6 +23,8 @@ Rablók és rendőrök meccse, alapból 20 perc.
 - **Rendőr:** a térképen körök mutatják, merre járt néhány másodperce a három leggazdagabb rabló. Akit megbilincselsz, annak a pénze a tiéd.
 - **Bolt:** a kivitt pénz megmarad, és a főmenü *Bolt* oldalán fegyverre, felszerelésre és ruhára költheted. A pisztoly mindig nálad van.
 
+Ha ötnél kevesebb a rendőr játékos, rabláskor gépi rendőrök is jönnek, hogy együtt öten legyenek egy rabló ellen.
+
 A főmenüben *A Nagy Balhé* → *Szoba megnyitása* indítja, a barátaid pedig a *Szerverek* oldalon lépnek be a címeddel, ahogy lent olvasható. A pénz és a megvett dolgok a saját gépeden tárolódnak.
 
 ## Közös játék az interneten
