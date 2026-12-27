@@ -14,6 +14,17 @@ Ezután az asztali **GYTA** ikonnal indul a játék. Az indító minden alkalomm
 
 **Gépigény:** 64 bites Windows 10 vagy 11, DirectX 12-es videokártya. A ray tracinghez azt támogató kártya kell; kikapcsolható. A képminőség és az élesség a főmenü *Beállítások* oldalán állítható.
 
+## A Nagy Balhé
+
+Rablók és rendőrök meccse, alapból 20 perc.
+
+- **Indulás:** repülőről ugrasz ki a város fölött, ott, ahol akarsz, és ejtőernyővel érsz földet.
+- **Rabló:** ládákat nyitsz, boltot és bankot rabolsz, majd a térképen zölddel jelölt helyek egyikén helikoptert hívsz. Csak az a pénz számít, amit kiviszel.
+- **Rendőr:** a térképen körök mutatják, merre járt néhány másodperce a három leggazdagabb rabló. Akit megbilincselsz, annak a pénze a tiéd.
+- **Bolt:** a kivitt pénz megmarad, és a főmenü *Bolt* oldalán fegyverre, felszerelésre és ruhára költheted. A pisztoly mindig nálad van.
+
+A főmenüben *A Nagy Balhé* → *Szoba megnyitása* indítja, a barátaid pedig a *Szerverek* oldalon lépnek be a címeddel, ahogy lent olvasható. A pénz és a megvett dolgok a saját gépeden tárolódnak.
+
 ## Közös játék az interneten
 
 **A házigazda:**
@@ -37,7 +48,8 @@ Helyi hálózaton a szerverek maguktól megjelennek a listán.
 | G | utasként átülés a volánhoz, buszlopás |
 | 1–4, bal és jobb gomb, R | fegyverváltás, lövés, célzás, újratöltés |
 | 5 | a kesztyű, ha megszerezted: bal gomb sugár, jobb gomb ütés, Space nagy ugrás |
-| E | küldetés, vásárlás |
+| E | küldetés, vásárlás; A Nagy Balhéban láda, helikopter, bilincs |
+| Space | A Nagy Balhéban kiugrás a gépből, ejtőernyő nyitása |
 | M, Tab, Esc | térkép, játékosok, menü |
 
 ## Források
