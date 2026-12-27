@@ -49,7 +49,7 @@ Helyi hálózaton a szerverek maguktól megjelennek a listán.
 | F | be- és kiszállás, autólopás, busz (nyomva tartva: utasként) |
 | G | utasként átülés a volánhoz, buszlopás |
 | 1–4, bal és jobb gomb, R | fegyverváltás, lövés, célzás, újratöltés |
-| 5 | a kesztyű, ha megszerezted: bal gomb sugár, jobb gomb ütés, Space nagy ugrás |
+| 5 | a kesztyű, ha megszerezted: bal gomb sugár, jobb gomb lökéshullám, Space nagy ugrás |
 | E | küldetés, vásárlás; A Nagy Balhéban láda, helikopter, bilincs |
 | Space | A Nagy Balhéban kiugrás a gépből, ejtőernyő nyitása |
 | M, Tab, Esc | térkép, játékosok, menü |
