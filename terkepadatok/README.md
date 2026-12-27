@@ -11,7 +11,7 @@ Ezek azok az adatfájlok, amelyeket a játék az OpenStreetMapből készített. 
 - © OpenStreetMap contributors, Overture Maps Foundation; Microsoft ML Buildings (ODbL) – a hiányzó házak alaprajza
 - A magasságok a Copernicus domborzati modellből valók, erre ez a megjegyzés vonatkozik: "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
 
-Az adatokat a játék kedvéért egyszerűsítettük, kiegészítettük és helyenként kitaláltuk (például a parkoló autók helyét). Navigációra nem valók.
+Az adatokat a játék kedvéért egyszerűsítettük, kiegészítettük és helyenként kitaláltuk (például a parkoló autók helyét). **Az üzletek, bankok és más cégek neve kitalált**, a megállók egy részének neve általános: a `places`, `interiors`, `stops` és `lines` nevei ezért eltérnek az OpenStreetMaptől, a helyük és a fajtájuk nem. Navigációra nem valók.
 
 ## In English
 
@@ -21,7 +21,7 @@ These are the data files the game has made from OpenStreetMap; the game contains
 
 **Sources:** © OpenStreetMap contributors (ODbL, https://www.openstreetmap.org/copyright); © OpenStreetMap contributors, Overture Maps Foundation, Microsoft ML Buildings (ODbL). Heights: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
 
-The data was simplified, completed and in places made up for the game (parked cars, for example). Not for navigation.
+The data was simplified, completed and in places made up for the game (parked cars, for example). **The names of shops, banks and other companies are invented** and some bus stops have general names, so the names in `places`, `interiors`, `stops` and `lines` differ from OpenStreetMap; their positions and kinds do not. Not for navigation.
 
 ## Formátum / format
 
