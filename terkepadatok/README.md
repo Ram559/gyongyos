@@ -1,8 +1,8 @@
-# Gyöngyös – a játék térképadatai / map data of the game
+# Heistfall – a játék térképadatai / map data of the game
 
 ## Magyarul
 
-Ezek azok az adatfájlok, amelyeket a játék az OpenStreetMapből készített. Ugyanezek vannak a játékban is.
+Ezek azok az adatfájlok, amelyeket a játék az OpenStreetMapből készített. Ugyanezek vannak a játékban is. A játék kitalált városának, Pearlmontnak a térképrajza ezekből a nyílt térképadatokból készült.
 
 **Licenc:** [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/), a teljes szöveg a `LICENSE.txt`-ben. Szabadon használhatod, átalakíthatod és továbbadhatod, ha megnevezed a forrást, és a belőle készült adatbázist is ezzel a licenccel adod tovább. A licenc csak ezekre a fájlokra szól, a játék többi részére nem.
 
@@ -11,17 +11,17 @@ Ezek azok az adatfájlok, amelyeket a játék az OpenStreetMapből készített. 
 - © OpenStreetMap contributors, Overture Maps Foundation; Microsoft ML Buildings (ODbL) – a hiányzó házak alaprajza
 - A magasságok a Copernicus domborzati modellből valók, erre ez a megjegyzés vonatkozik: "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
 
-Az adatokat a játék kedvéért egyszerűsítettük, kiegészítettük és helyenként kitaláltuk (például a parkoló autók helyét). **Az üzletek, bankok és más cégek neve kitalált**, a megállók egy részének neve általános: a `places`, `interiors`, `stops` és `lines` nevei ezért eltérnek az OpenStreetMaptől, a helyük és a fajtájuk nem. Navigációra nem valók.
+Az adatokat a játék kedvéért egyszerűsítettük, kiegészítettük és helyenként kitaláltuk (például a parkoló autók helyét). **Az utcák, városrészek, üzletek, bankok és más cégek neve kitalált** (angol nevek), a megállóknak kitalált angol nevük is van (`en`): a `streets`, `areas`, `names`, `places`, `interiors`, `stops` és `lines` nevei ezért eltérnek az OpenStreetMaptől, a helyük és a fajtájuk nem. Navigációra nem valók.
 
 ## In English
 
-These are the data files the game has made from OpenStreetMap; the game contains the same ones.
+These are the data files the game has made from OpenStreetMap; the game contains the same ones. The plan of Pearlmont, the invented town of the game, was made from this open map data.
 
 **Licence:** [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/), full text in `LICENSE.txt`. It covers these files only, not the rest of the game.
 
 **Sources:** © OpenStreetMap contributors (ODbL, https://www.openstreetmap.org/copyright); © OpenStreetMap contributors, Overture Maps Foundation, Microsoft ML Buildings (ODbL). Heights: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
 
-The data was simplified, completed and in places made up for the game (parked cars, for example). **The names of shops, banks and other companies are invented** and some bus stops have general names, so the names in `places`, `interiors`, `stops` and `lines` differ from OpenStreetMap; their positions and kinds do not. Not for navigation.
+The data was simplified, completed and in places made up for the game (parked cars, for example). **The names of streets, quarters, shops, banks and other companies are invented** and the bus stops have an invented English name as well (`en`), so the names in `streets`, `areas`, `names`, `places`, `interiors`, `stops` and `lines` differ from OpenStreetMap; their positions and kinds do not. Not for navigation.
 
 ## Formátum / format
 
