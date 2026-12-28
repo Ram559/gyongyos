@@ -1,6 +1,6 @@
 # GYTA – Gyöngyös Theft Auto
 
-Harmadik személyű, nyílt világú játék az egész Gyöngyösön és Gyöngyöshalászon. Autókkal, buszokkal, küldetésekkel, körözéssel, és barátokkal együtt is játszható.
+Harmadik személyű, nyílt világú játék az egész Gyöngyösön és Gyöngyöshalászon. Egyedül küldetésekkel, autókkal, buszokkal és körözéssel, barátokkal pedig A Nagy Balhé meccsein.
 
 ![A Fő tér](fo_ter.jpg)
 
@@ -25,20 +25,20 @@ Rablók és rendőrök meccse, alapból 20 perc.
 
 Ha ötnél kevesebb a rendőr játékos, rabláskor gépi rendőrök is jönnek, hogy együtt öten legyenek egy rabló ellen.
 
-A főmenüben *A Nagy Balhé* → *Szoba megnyitása* indítja, a barátaid pedig a *Szerverek* oldalon lépnek be a címeddel, ahogy lent olvasható. A pénz és a megvett dolgok a saját gépeden tárolódnak.
+A pénz és a megvett dolgok a saját gépeden tárolódnak.
 
-## Közös játék az interneten
+## Meccs barátokkal az interneten
 
 **A házigazda:**
 
-1. A routerben irányítsa a **7777-es UDP** kaput a saját gépére. A gép helyi címét a játék *Szerver indítása* oldala kiírja.
-2. A főmenüben válassza a *Szerver indítása* pontot, és adjon meg jelszót.
+1. A routerben irányítsa a **7777-es UDP** kaput a saját gépére. A gép helyi címét a játék a *Szoba megnyitása* gomb alatt kiírja.
+2. A főmenü *Játék* oldalán válassza *A Nagy Balhé* kártyát, a *Szoba nyitása* részben adjon meg jelszót, majd *Szoba megnyitása*.
 3. Ha a Windows tűzfal kérdez, engedélyezze a játékot.
-4. A játékban az Esc → *Meghívás* oldalon látja az internetes címét, ezt küldje el a többieknek.
+4. A szobában látja az internetes címét, ezt küldje el a többieknek.
 
-**A vendég:** *Szerverek* → beírja a címet és a jelszót → *Belépés*. A szerver ezután a listán marad.
+**A vendég:** *Játék* → *A Nagy Balhé* → a *Csatlakozás* részben beírja a címet és a jelszót → *Belépés*. A *Felvétel a listára* gombbal a cím megmarad.
 
-Helyi hálózaton a szerverek maguktól megjelennek a listán.
+Helyi hálózaton a szobák maguktól megjelennek a listán. Mindenkinél ugyanannak a verziónak kell futnia.
 
 ## Irányítás
 
@@ -62,6 +62,11 @@ Helyi hálózaton a szerverek maguktól megjelennek a listán.
 - Az épületek megrajzolásához mintául szolgáló fényképek: a [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Gy%C3%B6ngy%C3%B6s) fotósai (CC BY-SA és közkincs)
 - Domborzat: Copernicus DEM GLO-30 © DLR e.V. 2010–2014 és © Airbus Defence and Space GmbH 2014–2018, a Copernicus program keretében az Európai Unió és az ESA biztosítja; minden jog fenntartva
 - Unreal Engine, valamint a City Sample, a Lyra és a Niagara Examples elemei: Epic Games
+- Repülőgép: [AN-2 Military](https://www.fab.com/listings/e1e1129f-9ca2-49f9-b43d-d09d68950659), David-SDUK, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), átfestve és átalakítva
+- Pisztoly: [Compact 9mm Service Pistol](https://www.fab.com/listings/3f71c1d9-56c3-45f8-b3cf-82494512f573), ablaradi, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), átalakítva
+- Helikopter: MH-6 Little Bird Helicopter Animated, Hephaestus Studio (Fab), átfestve
+- Gépkarabély: FPS Weapon Bundle, Deadghost Interactive (Fab)
+- Lövéshangok: a Lyra (Epic Games) és a Modern Pistols SFX (Sound Kajiya, Fab) felvételeiből keverve
 - Fák: European Hornbeam, Quixel Megascans (Epic Games)
 - Magyar beszédhangok: MOSS-TTS modellel készült gépi hangok
 
