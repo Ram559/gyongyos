@@ -1,6 +1,6 @@
 # GYTA – Gyöngyös Theft Auto
 
-Harmadik személyű, nyílt világú játék az egész Gyöngyösön és Gyöngyöshalászon. Egyedül küldetésekkel, autókkal, buszokkal és körözéssel, barátokkal pedig A Nagy Balhé meccsein.
+Harmadik személyű, nyílt világú játék az egész Gyöngyösön. Egyedül küldetésekkel, autókkal, buszokkal és körözéssel, barátokkal pedig A Nagy Balhé meccsein.
 
 ![A Fő tér](fo_ter.jpg)
 
@@ -18,7 +18,7 @@ Ezután az asztali **GYTA** ikonnal indul a játék. Az indító minden alkalomm
 
 Rablók és rendőrök meccse, alapból 20 perc.
 
-- **Indulás:** repülőről ugrasz ki a város fölött, ott, ahol akarsz, és ejtőernyővel érsz földet.
+- **Indulás:** a rabló repülőről ugrik ki a város fölött, ott, ahol akar, és ejtőernyővel ér földet. A rendőr a rendőrkapitányságon kezd, ahol öt rendőrautó várja (F: beszállás, H: sziréna); a rablóknak ezek zárva vannak. Kiesés után a rabló helikopterből ugrik újra, a rendőr az őrsre kerül vissza.
 - **Rabló:** ládákat nyitsz, boltot és bankot rabolsz, majd a térképen zölddel jelölt helyek egyikén helikoptert hívsz. Csak az a pénz számít, amit kiviszel.
 - **Rendőr:** a térképen körök mutatják, merre járt néhány másodperce a három leggazdagabb rabló. Akit megbilincselsz, annak a pénze a tiéd.
 - **Bolt:** a kivitt pénz megmarad, és a főmenü *Bolt* oldalán fegyverre, felszerelésre és ruhára költheted. A pisztoly mindig nálad van.
@@ -51,7 +51,7 @@ Helyi hálózaton a szobák maguktól megjelennek a listán. Mindenkinél ugyana
 | 1–4, bal és jobb gomb, R | fegyverváltás, lövés, célzás, újratöltés |
 | 5 | a kesztyű, ha megszerezted: bal gomb sugár, jobb gomb lökéshullám, Space nagy ugrás |
 | E | küldetés, vásárlás; A Nagy Balhéban láda, helikopter, bilincs |
-| Space | A Nagy Balhéban kiugrás a gépből, ejtőernyő nyitása |
+| Space | A Nagy Balhéban (rablóként) kiugrás a gépből, ejtőernyő nyitása |
 | M, Tab, Esc | térkép, játékosok, menü |
 
 ## Források
