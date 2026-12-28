@@ -1,77 +1,86 @@
-# GYTA – Gyöngyös Theft Auto
+**English** · [Magyar](README.hu.md)
 
-Harmadik személyű, nyílt világú játék az egész Gyöngyösön. Egyedül küldetésekkel, autókkal, buszokkal és körözéssel, barátokkal pedig A Nagy Balhé meccsein.
+# Heistfall
 
-![A Fő tér](fo_ter.jpg)
+A third-person open-world game set in Pearlmont, an invented town. Play alone with missions, cars, buses and a wanted level, or with friends in matches of Bag & Run. Money is in dollars, and somewhere in town there is the Gauntlet of Power.
 
-## Telepítés
+Heistfall was called GYTA until version 0.14.
 
-1. Töltsd le a **[GyongyosTelepito.exe](https://github.com/Ram559/gyongyos/releases/latest/download/GyongyosTelepito.exe)** fájlt, és indítsd el.
-2. A Windows figyelmeztethet, mert a program nincs digitálisan aláírva. Ilyenkor: *További információ* → *Futtatás mindenképpen*.
-3. Nyomd meg a **Telepítés** gombot. Rendszergazdai jog nem kell.
+The game speaks English; Hungarian can be chosen in the game's *Settings* and in the launcher. The signs in Pearlmont are English in both languages.
 
-Ezután az asztali **GYTA** ikonnal indul a játék. Az indító minden alkalommal megnézi, van-e új verzió, és csak a megváltozott részeket tölti le.
+![Main Square](fo_ter.jpg)
 
-**Gépigény:** 64 bites Windows 10 vagy 11, DirectX 12-es videokártya. A ray tracinghez azt támogató kártya kell; kikapcsolható. A képminőség és az élesség a főmenü *Beállítások* oldalán állítható.
+## Install
 
-## A Nagy Balhé
+1. Download **[HeistfallSetup.exe](https://github.com/Ram559/gyongyos/releases/latest/download/HeistfallSetup.exe)** and run it.
+2. Windows may warn you, because the program is not digitally signed. Then: *More info* → *Run anyway*.
+3. Press **Install** (for Hungarian press **HU** in the top right first; it applies to the game too). No administrator rights are needed.
 
-Rablók és rendőrök meccse, alapból 20 perc.
+After that the **Heistfall** icon on the desktop starts the game. The launcher looks for a new version every time, and downloads only the parts that have changed.
 
-- **Indulás:** a rabló repülőről ugrik ki a város fölött, ott, ahol akar, és ejtőernyővel ér földet. A rendőr a rendőrkapitányságon kezd, ahol öt rendőrautó várja (F: beszállás, H: sziréna); a rablóknak ezek zárva vannak. Kiesés után a rabló helikopterből ugrik újra, a rendőr az őrsre kerül vissza.
-- **Rabló:** ládákat nyitsz, boltot és bankot rabolsz, majd a térképen zölddel jelölt helyek egyikén helikoptert hívsz. Csak az a pénz számít, amit kiviszel.
-- **Rendőr:** a térképen körök mutatják, merre járt néhány másodperce a három leggazdagabb rabló. Akit megbilincselsz, annak a pénze a tiéd.
-- **Bolt:** a kivitt pénz megmarad, és a főmenü *Bolt* oldalán fegyverre, felszerelésre és ruhára költheted. A pisztoly mindig nálad van.
+**You need:** 64-bit Windows 10 or 11 and a DirectX 12 graphics card. Ray tracing needs a card that supports it; it can be turned off. Picture quality and sharpness are set on the *Settings* page of the main menu.
 
-Ha ötnél kevesebb a rendőr játékos, rabláskor gépi rendőrök is jönnek, hogy együtt öten legyenek egy rabló ellen.
+## Bag & Run
 
-A pénz és a megvett dolgok a saját gépeden tárolódnak.
+A match of robbers and cops, 20 minutes by default.
 
-## Meccs barátokkal az interneten
+- **The start:** a robber jumps out of a plane above the town, wherever they like, and comes down by parachute. A cop starts at the Police Station, where five police cars wait (F: get in, H: siren); they are locked to robbers. After being knocked out, a robber jumps again from a helicopter and a cop goes back to the station.
+- **Robber:** you open crates, rob the shop and the bank, then call a helicopter at one of the places marked green on the map. Only the money you get out counts.
+- **Cop:** circles on the map show where the three richest robbers were a few seconds ago. Whoever you cuff, their money is yours.
+- **Shop:** the money you got out stays, and you can spend it on weapons, gear and clothes on the *Shop* page of the main menu. You always have the pistol.
 
-**A házigazda:**
+With fewer than five cop players, computer-controlled cops join a robbery, so that there are five against one robber.
 
-1. A routerben irányítsa a **7777-es UDP** kaput a saját gépére. A gép helyi címét a játék a *Szoba megnyitása* gomb alatt kiírja.
-2. A főmenü *Játék* oldalán válassza *A Nagy Balhé* kártyát, a *Szoba nyitása* részben adjon meg jelszót, majd *Szoba megnyitása*.
-3. Ha a Windows tűzfal kérdez, engedélyezze a játékot.
-4. A szobában látja az internetes címét, ezt küldje el a többieknek.
+Money and the things you bought are kept on your own computer.
 
-**A vendég:** *Játék* → *A Nagy Balhé* → a *Csatlakozás* részben beírja a címet és a jelszót → *Belépés*. A *Felvétel a listára* gombbal a cím megmarad.
+## A match with friends over the internet
 
-Helyi hálózaton a szobák maguktól megjelennek a listán. Mindenkinél ugyanannak a verziónak kell futnia.
+**The host:**
 
-## Irányítás
+1. In the router, forward **UDP port 7777** to your computer. The game shows the local address of the computer under the *Open Room* button.
+2. On the *Play* page of the main menu choose the *Bag & Run* card, give a password under *Open a Room*, then press *Open Room*.
+3. If the Windows firewall asks, allow the game.
+4. In the room you see your internet address; send it to the others.
 
-| Billentyű | Mit csinál |
+**The guest:** *Play* → *Bag & Run* → under *Join a Room* type the address and the password → *Join*. The *Add to List* button keeps the address.
+
+On a local network the rooms show up in the list by themselves. Everybody has to run the same version.
+
+## Controls
+
+| Key | What it does |
 |---|---|
-| W A S D, egér | mozgás, nézelődés, vezetés |
-| Shift, Space, C | futás, ugrás (autóban kézifék), guggolás |
-| F | be- és kiszállás, autólopás, busz (nyomva tartva: utasként) |
-| G | utasként átülés a volánhoz, buszlopás |
-| 1–4, bal és jobb gomb, R | fegyverváltás, lövés, célzás, újratöltés |
-| 5 | a kesztyű, ha megszerezted: bal gomb sugár, jobb gomb lökéshullám, Space nagy ugrás |
-| E | küldetés, vásárlás; A Nagy Balhéban láda, helikopter, bilincs |
-| Space | A Nagy Balhéban (rablóként) kiugrás a gépből, ejtőernyő nyitása |
-| M, Tab, Esc | térkép, játékosok, menü |
+| W A S D, mouse | move, look, drive |
+| Shift, Space, C | run, jump (handbrake in a car), crouch |
+| F | get in and out, steal a car, bus (hold: as a passenger) |
+| G | move from the passenger seat to the wheel, steal a bus |
+| H | horn; siren in a police car |
+| 1–4 or mouse wheel, left and right button, R | change weapon, shoot, aim, reload |
+| 5 | the Gauntlet of Power, once you have it: left button beam, right button shockwave, Space big jump |
+| E | mission, buy; in Bag & Run crate, helicopter, cuffs |
+| Space | in Bag & Run (as a robber) jump from the plane, open the parachute |
+| M, Tab, Esc | map, players, menu |
 
-## Források
+## Credits
 
-- Térképadat: © [OpenStreetMap](https://www.openstreetmap.org/copyright) közreműködők (ODbL)
-- A játékhoz ebből készített adatfájlok: [terkepadatok](terkepadatok) mappa, szintén ODbL licenccel, szabadon felhasználhatók
-- Kiegészítő épület-alaprajzok: Overture Maps Foundation, Microsoft ML Buildings (ODbL)
-- Az épületek megrajzolásához mintául szolgáló fényképek: a [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Gy%C3%B6ngy%C3%B6s) fotósai (CC BY-SA és közkincs)
-- Domborzat: Copernicus DEM GLO-30 © DLR e.V. 2010–2014 és © Airbus Defence and Space GmbH 2014–2018, a Copernicus program keretében az Európai Unió és az ESA biztosítja; minden jog fenntartva
-- Unreal Engine, valamint a City Sample, a Lyra és a Niagara Examples elemei: Epic Games
-- Repülőgép: [AN-2 Military](https://www.fab.com/listings/e1e1129f-9ca2-49f9-b43d-d09d68950659), David-SDUK, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), átfestve és átalakítva
-- Pisztoly: [Compact 9mm Service Pistol](https://www.fab.com/listings/3f71c1d9-56c3-45f8-b3cf-82494512f573), ablaradi, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), átalakítva
-- Helikopter: MH-6 Little Bird Helicopter Animated, Hephaestus Studio (Fab), átfestve
-- Gépkarabély: FPS Weapon Bundle, Deadghost Interactive (Fab)
-- Lövéshangok: a Lyra (Epic Games) és a Modern Pistols SFX (Sound Kajiya, Fab) felvételeiből keverve
-- Fák: European Hornbeam, Quixel Megascans (Epic Games)
-- Magyar beszédhangok: MOSS-TTS modellel készült gépi hangok
+- Map data: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL)
+- The data files made from it for the game: the [terkepadatok](terkepadatok) folder, also under the ODbL, free to use
+- The town plan of Pearlmont was made from open map data
+- Additional building footprints: Overture Maps Foundation, Microsoft ML Buildings (ODbL)
+- Photographs used as models for drawing the buildings: the photographers of [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Gy%C3%B6ngy%C3%B6s) (CC BY-SA and public domain)
+- Terrain: Copernicus DEM GLO-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved
+- Unreal Engine, and elements of City Sample, Lyra and Niagara Examples: Epic Games
+- Aeroplane: [AN-2 Military](https://www.fab.com/listings/e1e1129f-9ca2-49f9-b43d-d09d68950659), David-SDUK, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), repainted and modified
+- Pistol: [Compact 9mm Service Pistol](https://www.fab.com/listings/3f71c1d9-56c3-45f8-b3cf-82494512f573), ablaradi, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified
+- Helicopter: MH-6 Little Bird Helicopter Animated, Hephaestus Studio (Fab), repainted
+- Assault rifle: FPS Weapon Bundle, Deadghost Interactive (Fab)
+- Gunshots: mixed from the recordings of Lyra (Epic Games) and Modern Pistols SFX (Sound Kajiya, Fab)
+- Trees: European Hornbeam, Quixel Megascans (Epic Games)
+- Voices in English and Hungarian: machine voices made with the MOSS-TTS model
+- Letters: Barlow and Barlow Condensed, © 2017 The Barlow Project Authors (SIL Open Font License 1.1)
 
-A GYTA az Unreal® Engine-t használja. Az Unreal® az Epic Games, Inc. védjegye vagy bejegyzett védjegye az Amerikai Egyesült Államokban és máshol. Unreal® Engine, Copyright 1998–2026, Epic Games, Inc. Minden jog fenntartva.
+Heistfall uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998–2026, Epic Games, Inc. All rights reserved.
 
-A játékban szereplő üzletek, bankok, benzinkutak és cégek neve kitalált, az intézmények felirata általános; a köztéri szobrok és szökőkutak saját tervek. A szereplők és a történet a képzelet műve, valódi személyhez vagy céghez nincs közük.
+The names of the shops, banks, petrol stations and companies in the game are invented, institutions carry general signs; the public statues and fountains are our own designs. The characters and the story are fiction and have nothing to do with any real person or company.
 
-A GYTA önálló, nem kereskedelmi játék, más játékok kiadóihoz nincs köze.
+Heistfall is an independent, non-commercial game, not connected with the publishers of other games.
