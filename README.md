@@ -1,12 +1,8 @@
-**English** · [Magyar](README.hu.md)
-
 # Heistfall
 
-A third-person open-world game set in Pearlmont, an invented town. Play alone with missions, cars, buses and a wanted level, or with friends in matches of Bag & Run. Money is in dollars, and somewhere in town there is the Gauntlet of Power.
+Robbers and cops in Pearlmont, an invented town: a third-person open-world game played in matches of Bag & Run, with shops and a bank to rob, cars and buses to take, and somewhere in town the Gauntlet of Power. Money is in dollars.
 
-Heistfall was called GYTA until version 0.14.
-
-The game speaks English; Hungarian can be chosen in the game's *Settings* and in the launcher. The signs in Pearlmont are English in both languages.
+Heistfall was called GYTA until version 0.14. The game is in English.
 
 ![Main Square](fo_ter.jpg)
 
@@ -14,7 +10,7 @@ The game speaks English; Hungarian can be chosen in the game's *Settings* and in
 
 1. Download **[HeistfallSetup.exe](https://github.com/Ram559/gyongyos/releases/latest/download/HeistfallSetup.exe)** and run it.
 2. Windows may warn you, because the program is not digitally signed. Then: *More info* → *Run anyway*.
-3. Press **Install** (for Hungarian press **HU** in the top right first; it applies to the game too). No administrator rights are needed.
+3. Press **Install**. No administrator rights are needed.
 
 After that the **Heistfall** icon on the desktop starts the game. The launcher looks for a new version every time, and downloads only the parts that have changed.
 
@@ -22,7 +18,7 @@ After that the **Heistfall** icon on the desktop starts the game. The launcher l
 
 ## Bag & Run
 
-A match of robbers and cops, 20 minutes by default.
+A match of robbers and cops, 20 minutes by default. It is the game: you get into the town through a room. The host may also start alone.
 
 - **The start:** a robber jumps out of a plane above the town, wherever they like, and comes down by parachute. A cop starts at the Police Station, where five police cars wait (F: get in, H: siren); they are locked to robbers. After being knocked out, a robber jumps again from a helicopter and a cop goes back to the station.
 - **Robber:** you open crates, rob the shop and the bank, then call a helicopter at one of the places marked green on the map. Only the money you get out counts.
@@ -38,11 +34,11 @@ Money and the things you bought are kept on your own computer.
 **The host:**
 
 1. In the router, forward **UDP port 7777** to your computer. The game shows the local address of the computer under the *Open Room* button.
-2. On the *Play* page of the main menu choose the *Bag & Run* card, give a password under *Open a Room*, then press *Open Room*.
+2. Press *Play* in the main menu, give a password under *Open a Room*, then press *Open Room*.
 3. If the Windows firewall asks, allow the game.
 4. In the room you see your internet address; send it to the others.
 
-**The guest:** *Play* → *Bag & Run* → under *Join a Room* type the address and the password → *Join*. The *Add to List* button keeps the address.
+**The guest:** *Play* → under *Join a Room* type the address and the password → *Join*. The *Add to List* button keeps the address.
 
 On a local network the rooms show up in the list by themselves. Everybody has to run the same version.
 
@@ -57,8 +53,8 @@ On a local network the rooms show up in the list by themselves. Everybody has to
 | H | horn; siren in a police car |
 | 1–4 or mouse wheel, left and right button, R | change weapon, shoot, aim, reload |
 | 5 | the Gauntlet of Power, once you have it: left button beam, right button shockwave, Space big jump |
-| E | mission, buy; in Bag & Run crate, helicopter, cuffs |
-| Space | in Bag & Run (as a robber) jump from the plane, open the parachute |
+| E | buy, take; crate, helicopter, cuffs |
+| Space | as a robber: jump from the plane, open the parachute |
 | M, Tab, Esc | map, players, menu |
 
 ## Credits
@@ -76,11 +72,11 @@ On a local network the rooms show up in the list by themselves. Everybody has to
 - Assault rifle: FPS Weapon Bundle, Deadghost Interactive (Fab)
 - Gunshots: mixed from the recordings of Lyra (Epic Games) and Modern Pistols SFX (Sound Kajiya, Fab)
 - Trees: European Hornbeam, Quixel Megascans (Epic Games)
-- Voices in English and Hungarian: machine voices made with the MOSS-TTS model
+- Voices: machine voices made with the MOSS-TTS model
 - Letters: Barlow and Barlow Condensed, © 2017 The Barlow Project Authors (SIL Open Font License 1.1)
 
 Heistfall uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998–2026, Epic Games, Inc. All rights reserved.
 
-The names of the shops, banks, petrol stations and companies in the game are invented, institutions carry general signs; the public statues and fountains are our own designs. The characters and the story are fiction and have nothing to do with any real person or company.
+The names of the shops, banks, petrol stations and companies in the game are invented, institutions carry general signs; the public statues and fountains are our own designs. The characters are fiction and have nothing to do with any real person or company.
 
 Heistfall is an independent, non-commercial game, not connected with the publishers of other games.
