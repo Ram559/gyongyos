@@ -18,7 +18,7 @@ After that the **Heistfall** icon on the desktop starts the game. The launcher l
 
 ## Bag & Run
 
-A match of robbers and cops for up to 32 players, 20 minutes by default. It is the game: you get into the town through a room. The host may also start alone.
+A match of robbers and cops for up to 32 players, 20 minutes by default. It is the game: you get into the town through a server, and one player is enough to start.
 
 - **The start:** a robber jumps out of a plane above the town, wherever they like, and comes down by parachute. A cop starts at the Police Station, where five police cars wait (F: get in, H: siren); they are locked to robbers. After being knocked out, a robber jumps again from a helicopter and a cop goes back to the station.
 - **Robber:** you open crates, rob the shop and the bank, then call a helicopter at one of the places marked green on the map. Only the money you get out counts.
@@ -29,20 +29,19 @@ With fewer than five cop players, computer-controlled cops join a robbery, so th
 
 Money and the things you bought are kept on your own computer.
 
-## A match with friends over the internet
+## Servers
 
-**The host:**
+Matches run on servers: a server is the game without a picture, and nobody plays on that computer. Everybody else joins it from the *Play* page of the main menu.
 
-1. In the router, forward **UDP port 7777** to your computer. The game shows the local address of the computer under the *Open Room* button.
-2. Press *Play* in the main menu, give a password under *Open a Room*, then press *Open Room*.
-3. If the Windows firewall asks, allow the game.
-4. In the room you see your internet address; send it to the others.
+**Joining:** *Play* → choose a server from the list → *Join*. If yours is not on the list, type its address, and the password if it has one; *Add to List* keeps it. Servers on your own network show up by themselves. Everybody has to run the same version.
 
-**The guest:** *Play* → under *Join a Room* type the address and the password → *Join*. The *Add to List* button keeps the address.
+**Running one:**
 
-The more players there are, the more the computer and the upload speed of the host have to do.
+1. Start `HeistfallServer.bat` in the folder of the game. A black window shows who comes and goes; Ctrl+C stops the server.
+2. Its name, password, number of players and length of a match are in `%LOCALAPPDATA%\HeistfallServer\Saved\Server\server.txt`, made at the first start.
+3. For players from the internet, forward **UDP port 7777** in the router to that computer, and allow the game if the Windows firewall asks. Then give them your internet address.
 
-On a local network the rooms show up in the list by themselves. Everybody has to run the same version.
+The match begins by itself when the players are ready. The more players there are, the more the computer and the upload speed of the server have to do.
 
 ## Controls
 
@@ -74,7 +73,12 @@ On a local network the rooms show up in the list by themselves. Everybody has to
 - Assault rifle: FPS Weapon Bundle, Deadghost Interactive (Fab)
 - Gunshots: mixed from the recordings of Lyra (Epic Games) and Modern Pistols SFX (Sound Kajiya, Fab)
 - Trees: European Hornbeam, Quixel Megascans (Epic Games)
+- Movement: Game Animation Sample (Epic Games); FREE Dramatic Death by Darkania Works, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified; free packs of RamsterZ, VanillaLoop, voxel vision, Reallusion, MoCap Online, MoCap Central and others; some moves were made from recordings of [mocap.cs.cmu.edu](http://mocap.cs.cmu.edu) (created with funding from NSF EIA-0196217)
+- Sounds under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified: Free City & Nature Sounds, Free Crowd Cheering Sounds and Free Thunder Sounds by Gregor Quendel; Footsteps Mini Sound Pack by Mechanics Mechanics
+- Models under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified: Free Realistic CCTV Security Camera System by Bogdan Pirvulescu; Battle Royale Props by ART EQUILIBRIUM; Simple Water Puddles by JVAD3D Models
+- Every maker of the sounds, movements, models and effects is named in the game: main menu, *Credits & Licenses*
 - Voices: machine voices made with the MOSS-TTS model
+- Music, from Pixabay under the [Pixabay Content License](https://pixabay.com/service/license-summary/): "Suspense" by leberch (robberies) and "Ambient Landscape" by Sub_Clair (menu), both edited
 - Letters: Barlow and Barlow Condensed, © 2017 The Barlow Project Authors (SIL Open Font License 1.1)
 
 Heistfall uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998–2026, Epic Games, Inc. All rights reserved.
