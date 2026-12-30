@@ -18,7 +18,7 @@ After that the **Heistfall** icon on the desktop starts the game. The launcher l
 
 ## Bag & Run
 
-A match of robbers and cops, 20 minutes by default. It is the game: you get into the town through a room. The host may also start alone.
+A match of robbers and cops for up to 32 players, 20 minutes by default. It is the game: you get into the town through a room. The host may also start alone.
 
 - **The start:** a robber jumps out of a plane above the town, wherever they like, and comes down by parachute. A cop starts at the Police Station, where five police cars wait (F: get in, H: siren); they are locked to robbers. After being knocked out, a robber jumps again from a helicopter and a cop goes back to the station.
 - **Robber:** you open crates, rob the shop and the bank, then call a helicopter at one of the places marked green on the map. Only the money you get out counts.
@@ -39,6 +39,8 @@ Money and the things you bought are kept on your own computer.
 4. In the room you see your internet address; send it to the others.
 
 **The guest:** *Play* → under *Join a Room* type the address and the password → *Join*. The *Add to List* button keeps the address.
+
+The more players there are, the more the computer and the upload speed of the host have to do.
 
 On a local network the rooms show up in the list by themselves. Everybody has to run the same version.
 
