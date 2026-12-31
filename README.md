@@ -21,13 +21,15 @@ After that the **Heistfall** icon on the desktop starts the game. The launcher l
 A match of robbers and cops for up to 32 players, 20 minutes by default. It is the game: you get into the town through a server, and one player is enough to start.
 
 - **The start:** a robber jumps out of a plane above the town, wherever they like, and comes down by parachute. A cop starts at the Police Station, where five police cars wait (F: get in, H: siren); they are locked to robbers. After being knocked out, a robber jumps again from a helicopter and a cop goes back to the station.
-- **Robber:** you open crates, rob shops and banks, then call a helicopter at one of the places marked green on the map. Only the money you get out counts.
+- **Robber:** you open crates, rob shops and banks, then call a helicopter at one of the places marked green on the map. Only what you get out is yours: the money, and also the weapons, armor, ammunition and first aid kits you found.
 - **Cop:** circles on the map show where the three richest robbers were a few seconds ago. Whoever you cuff, their money is yours.
-- **Shop:** the money you got out stays, and you can spend it on weapons, gear and clothes on the *Shop* page of the main menu. You always have the pistol.
+- **Everything is at stake:** what you take with you, you can lose. If you are killed or cuffed, or walk away from a match, it is gone, whether you found it or bought it. What you carried lies in a bag where you fell, and anybody may pick it up. What stayed in your stash is safe.
+- **Inventory:** on this page of the main menu you put together what you take along: two weapons, one armor, ammunition, first aid kits and clothes. You always get a pistol, so an empty stash is never the end. You can repack between two jumps, too.
+- **Shop:** the money you got out buys weapons, armor, ammunition, first aid kits and clothes. What you don't need you can sell for a part of its price.
 
-With fewer than five cop players, computer-controlled cops join a robbery, so that there are five against one robber.
+With fewer than five cop players, computer-controlled cops join a robbery, so that there are five against one robber. In a bank they don't wait outside: they come in.
 
-Money and the things you bought are kept on your own computer.
+Your money and your stash are kept on your own computer. If the connection to the server breaks, you get back what you took with you.
 
 ## Servers
 
@@ -51,9 +53,9 @@ The match begins by itself when the players are ready. The more players there ar
 | Shift, Space, C | run, jump (handbrake in a car), crouch |
 | F | get in and out, steal a car, bus (hold: as a passenger) |
 | G | move from the passenger seat to the wheel, steal a bus |
-| H | horn; siren in a police car |
+| H | horn, siren in a police car; on foot hold it to use a first aid kit |
 | 1–4 or mouse wheel, left and right button, R | change weapon, shoot, aim, reload |
-| 5 | the Gauntlet of Power, once you have it: left button beam, right button shockwave, Space big jump |
+| 5 | the Gauntlet of Power, once you have it: left button beam, right button shockwave (hold it to charge: it reaches farther), Space big jump |
 | E | buy, take; crate, helicopter, cuffs |
 | Space | as a robber: jump from the plane, open the parachute |
 | M, Tab, Esc | map, players, menu |
@@ -72,13 +74,13 @@ The match begins by itself when the players are ready. The more players there ar
 - Helicopter: MH-6 Little Bird Helicopter Animated, Hephaestus Studio (Fab), repainted
 - Assault rifle: FPS Weapon Bundle, Deadghost Interactive (Fab)
 - Gunshots: mixed from the recordings of Lyra (Epic Games) and Modern Pistols SFX (Sound Kajiya, Fab)
-- Trees: European Hornbeam, Quixel Megascans (Epic Games)
+- Trees: European Hornbeam, and surfaces, plants and posters: Quixel Megascans (Epic Games)
 - Movement: Game Animation Sample (Epic Games); FREE Dramatic Death by Darkania Works, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified; free packs of RamsterZ, VanillaLoop, voxel vision, Reallusion, MoCap Online, MoCap Central and others; some moves were made from recordings of [mocap.cs.cmu.edu](http://mocap.cs.cmu.edu) (created with funding from NSF EIA-0196217)
 - Sounds under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified: Free City & Nature Sounds, Free Crowd Cheering Sounds and Free Thunder Sounds by Gregor Quendel; Footsteps Mini Sound Pack by Mechanics Mechanics
 - Models under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified: Free Realistic CCTV Security Camera System by Bogdan Pirvulescu; Battle Royale Props by ART EQUILIBRIUM; Simple Water Puddles by JVAD3D Models
 - Every maker of the sounds, movements, models and effects is named in the game: main menu, *Credits & Licenses*
 - Voices: machine voices made with the MOSS-TTS model
-- Music, from Pixabay under the [Pixabay Content License](https://pixabay.com/service/license-summary/): "Suspense" by leberch (robberies) and "Ambient Landscape" by Sub_Clair (menu), both edited
+- Music, from Pixabay under the [Pixabay Content License](https://pixabay.com/service/license-summary/), all edited: "Ambient Landscape" by Sub_Clair, "Suspense" by leberch, "Epic Action Cinematic Trailer (Epic Emotional)" by BombinSound, "Breach | Tactical Cinematic Action" by diogodasilvasimoes, "Epic Drum And Bass Breakbeat" by AudioDollar, "Action Chase - Adrenaline Soundtrack" by Lilliben, "Countdown" by Kaden_Cook, "Monumental Victory" by BlenderTimer and "failed" by mini_Moss
 - Letters: Barlow and Barlow Condensed, © 2017 The Barlow Project Authors (SIL Open Font License 1.1)
 
 Heistfall uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998–2026, Epic Games, Inc. All rights reserved.
