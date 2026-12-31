@@ -1,6 +1,6 @@
 # Heistfall
 
-Robbers and cops in Pearlmont, an invented town: a third-person open-world game played in matches of Bag & Run, with shops and a bank to rob, cars and buses to take, and somewhere in town the Gauntlet of Power. Money is in dollars.
+Robbers and cops in Pearlmont, an invented town: a third-person open-world game played in matches of Bag & Run, with 60 shops and 14 banks to rob, cars and buses to take, and somewhere in town the Gauntlet of Power. Money is in dollars.
 
 Heistfall was called GYTA until version 0.14. The game is in English.
 
@@ -21,7 +21,7 @@ After that the **Heistfall** icon on the desktop starts the game. The launcher l
 A match of robbers and cops for up to 32 players, 20 minutes by default. It is the game: you get into the town through a server, and one player is enough to start.
 
 - **The start:** a robber jumps out of a plane above the town, wherever they like, and comes down by parachute. A cop starts at the Police Station, where five police cars wait (F: get in, H: siren); they are locked to robbers. After being knocked out, a robber jumps again from a helicopter and a cop goes back to the station.
-- **Robber:** you open crates, rob the shop and the bank, then call a helicopter at one of the places marked green on the map. Only the money you get out counts.
+- **Robber:** you open crates, rob shops and banks, then call a helicopter at one of the places marked green on the map. Only the money you get out counts.
 - **Cop:** circles on the map show where the three richest robbers were a few seconds ago. Whoever you cuff, their money is yours.
 - **Shop:** the money you got out stays, and you can spend it on weapons, gear and clothes on the *Shop* page of the main menu. You always have the pistol.
 
